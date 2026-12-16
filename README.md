@@ -1,8 +1,8 @@
 <!--
 yaml_schema_version: "2.2"
-document_version: "2.8"
-document_last_updated_date: "2026-11-26"
-doctument_last_updated_time: "23:37:04 CST"
+document_version: "2.9"
+document_last_updated_date: "2026-12-15"
+doctument_last_updated_time: "21:56:54 CST"
 -->
 
 <br>
@@ -228,6 +228,7 @@ C:.
 |   |       golden_template.html
 |   |       golden_template_universal_assignment_index_page.html
 |   |       golden_template_universal_assignment_page.html
+|   |       golden_template_universal_grading_rubric.html
 |   |       golden_template_universal_lecture_index_page.html
 |   |       golden_template_universal_lecture_page.html
 |   |       golden_template_universal_module_index_page.html
@@ -235,18 +236,22 @@ C:.
 |   |       golden_template_universal_phase_index_page.html
 |   |       golden_template_universal_phase_page.html
 |   |       golden_template_universal_syllabus.html
-|   |       golden_template_universal_term_project_proposal_page
+|   |       golden_template_universal_term_project_proposal_page.html
 |   |       README.md
 |   |       
 |   \---repo_structures
 |           directory_README_academic_template.md
+|           modules_index_README_template.md
 |           module_README_template.md
+|           phases_index_README_template.md
 |           phase_README_template.md
+|           syllabus_README_template.md
 |           
 \---term_project
     |   .gitkeep
     |   
     \---docker
-            .gitkeep            
+            .gitkeep
+            
 ```
 </details>
